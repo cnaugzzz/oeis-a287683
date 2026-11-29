@@ -1,0 +1,12 @@
+{
+  "problem": "oeis-a287683",
+  "source_repository": "cnaugzzz/open-math-agents",
+  "source_commit": "aa9ed78f5a72dd6aafd34e1e3270125c3f095eb5",
+  "proof_path": "proofs/oeis-a287683.lean",
+  "proof_git_blob_sha": "11d0e5f1b3e9f946afe5a28dd6894067ca88ff05",
+  "upstream_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/91327",
+  "status_at_publication": "Submitted to the community repository; awaiting merge",
+  "status_date": "2026-11-29",
+  "snapshot_policy": "Unchanged proof snapshot; community PR is the maintained contribution record.",
+  "supporting_notices_source_commit": "aa9ed78f5a72dd6aafd34e1e3270125c3f095eb5"
+}
