@@ -1,6 +1,6 @@
 # OEIS A287683: Infinitely many practical-number quintuples
 
-**Submitted to the community repository; awaiting merge.** Status recorded 29 November 2026; [view the live submission](https://github.com/lefttosolve2/open-math-agents/pull/91327).
+**Merged into the community repository.** Status recorded 29 November 2026; [view the live submission](https://github.com/lefttosolve2/open-math-agents/pull/91327).
 
 ## The result
 
@@ -20,7 +20,7 @@ This repository is a public release snapshot of the submitted proof. The communi
 
 ## Verification
 
-The submission reports acceptance by the local community checker, with solution axioms restricted to `propext`, `Classical.choice` and `Quot.sound`. The upstream pull request is still awaiting merge at the status date. Repository merge status and formal checking do not by themselves establish novelty or external mathematical peer review.
+The submission reports acceptance by the local community checker, with solution axioms restricted to `propext`, `Classical.choice` and `Quot.sound`. The upstream pull request was merged on 29 November 2026. Repository merge status and formal checking do not by themselves establish novelty or external mathematical peer review.
 
 See [VERIFY.md](VERIFY.md) for commands to reproduce the check in its pinned environment. The proof uses the community project's generated statement module and is not a standalone Lean project.
 
